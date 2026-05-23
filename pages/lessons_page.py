@@ -15,6 +15,7 @@ class LessonsPage:
         self.fullscreen_exit = (By.CSS_SELECTOR, "#app > div > div.videolesson > div > div:nth-child(2) > div > div:nth-child(3) > div.video-player-proweb > div > div.video-player-proweb__controlls > div.video-player-proweb__controllers > div.video-player-proweb__controllers-right > button:nth-child(3)")
         self.btn_back = (By.CSS_SELECTOR, "#app > div > div.videolesson > div > div:nth-child(2) > div > div.back-to-less.back-to-less-lesson")
 
+    
     def click_btn_lessons(self):
         wait = WebDriverWait(self.driver, 10)
         wait.until(EC.element_to_be_clickable(self.btn_lessons)).click()
